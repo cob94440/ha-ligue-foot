@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ligue Foot — Choix de la ligue",
+        "description": "Sélectionne la compétition à suivre.",
+        "data": {
+          "league": "Ligue"
+        }
+      },
+      "team": {
+        "title": "Ligue Foot — Choix de l'équipe",
+        "description": "Sélectionne ton équipe favorite.",
+        "data": {
+          "team_id": "Équipe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de contacter l'API ESPN. Vérifie ta connexion Internet."
+    },
+    "abort": {
+      "already_configured": "Cette équipe est déjà configurée."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options — Notifications",
+        "data": {
+          "notify_kickoff": "Notifier au coup d'envoi",
+          "notify_goal": "Notifier à chaque but",
+          "notify_red_card": "Notifier les cartons rouges",
+          "notify_match_end": "Notifier la fin du match",
+          "notify_service": "Service de notification HA (ex: notify.mobile_app)",
+          "silence_start": "Début de la plage de silence (HH:MM)",
+          "silence_end": "Fin de la plage de silence (HH:MM)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_match": {
+        "name": "Prochain match"
+      },
+      "standings": {
+        "name": "Classement"
+      },
+      "form": {
+        "name": "Forme"
+      },
+      "sync_status": {
+        "name": "Synchronisation",
+        "state": {
+          "ready": "Prêt",
+          "initializing": "Initialisation",
+          "fetching": "Mise à jour",
+          "rate_limited": "Quota dépassé",
+          "provider_unavailable": "ESPN indisponible"
+        }
+      }
+    },
+    "binary_sensor": {
+      "match_live": {
+        "name": "Match en cours"
+      },
+      "match_today": {
+        "name": "Match aujourd'hui"
+      },
+      "match_tomorrow": {
+        "name": "Match demain"
+      }
+    }
+  }
+}
