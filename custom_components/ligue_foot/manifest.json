@@ -1,19 +1,18 @@
 {
     "domain":  "ligue_foot",
     "name":  "Ligue Foot",
-    "version":  "0.1.0",
+    "codeowners":  [
+                       "@cob94440"
+                   ],
     "config_flow":  true,
-    "iot_class":  "cloud_polling",
-    "requirements":  [
-
-                     ],
     "dependencies":  [
 
                      ],
-    "homeassistant":  "2024.1.0",
     "documentation":  "https://github.com/cob94440/ha-ligue-foot",
+    "iot_class":  "cloud_polling",
     "issue_tracker":  "https://github.com/cob94440/ha-ligue-foot/issues",
-    "codeowners":  [
-                       "@cob94440"
-                   ]
+    "requirements":  [
+
+                     ],
+    "version":  "0.1.0"
 }
